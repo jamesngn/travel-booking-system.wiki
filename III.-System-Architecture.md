@@ -9,20 +9,21 @@ The overall system architecture follows a client-server model, where the client-
 The Travel Booking System consists of the following main components and modules:
 
 * User Interface (Web or Desktop)
-* Responsible for presenting a user-friendly interface for customers to interact with the system.
-* Web Interface: Developed using HTML, CSS, JavaScript, and JSP (Java Server Pages).
-* Desktop Interface (optional): Developed using JavaFX or Swing.
+  * ReResponsible for presenting a user-friendly interface for customers to interact with the system.
+  * Web Interface: Developed using HTML, CSS, JavaScript, and JSP (Java Server Pages).
+  * Desktop Interface (optional): Developed using JavaFX or Swing.
+
 * Business Logic Layer
-* Encapsulates the core functionality and business rules of the application.
-* Consists of various modules such as User Management, Travel Search, Booking Management, and Payment Processing.
-* Implemented using Java classes and follows Object-Oriented Design principles.
+  * Encapsulates the core functionality and business rules of the application.
+  * Consists of various modules such as User Management, Travel Search, Booking Management, and Payment Processing.
+  * Implemented using Java classes and follows Object-Oriented Design principles.
 * Data Access Layer
-* Handles data persistence and retrieval operations.
-* Communicates with the database using JDBC (Java Database Connectivity) or JPA (Java Persistence API).
-* Implements Data Access Objects (DAOs) to abstract the data access logic.
+  * Handles data persistence and retrieval operations.
+  * Communicates with the database using JDBC (Java Database Connectivity) or JPA (Java Persistence API).
+  * Implements Data Access Objects (DAOs) to abstract the data access logic.
 * Database
-* Stores and manages application data, such as user information, travel options, bookings, and transactions.
-* Relational database management systems like MySQL or PostgreSQL can be used.
+  * Stores and manages application data, such as user information, travel options, bookings, and transactions.
+  * Relational database management systems like MySQL or PostgreSQL can be used.
 
 ## 3.3. Technology Stack
 
